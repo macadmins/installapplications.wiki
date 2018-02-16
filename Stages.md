@@ -14,3 +14,7 @@ Packages/rootscripts that should be prioritized for download/installation and ca
 
 ## `userland`
 Packages/rootscripts/userscripts that should be prioritized for download/installation but may need to be installed in the user's context. This could be your UI tooling that informs the user that a DEP workflow is being used. This stage will wait for a user session before installing.
+
+
+### Notes
+InstallApplications will only begin installing `userland` when a user session has been started. This is to reduce the likelihood of your packages attempting to start UI elements during SetupAssistant.
