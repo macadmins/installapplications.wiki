@@ -8,4 +8,4 @@ MDM's that currently support this out of the box/UI:
 MDM's that support replacing their agent installation:
 * FileWave
 
-You can potentially use InstallApplications with other MDM's, however there may be race conditions/slow UX that is now conducive to custom DEP.
+You can potentially use InstallApplications with other MDM's, however there may be race conditions/slow UX that is not conducive to custom DEP.
