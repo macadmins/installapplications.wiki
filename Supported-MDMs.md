@@ -5,6 +5,7 @@ MDM's that currently support this out of the box/UI:
 * MicroMDM
 * SimpleMDM
 * MobileIron
+* Mosyle
 
 MDM's that support replacing their agent installation:
 * FileWave
