@@ -7,4 +7,18 @@ Check the following, starting from the top and working down.
 3. Connectivity - ensure that the location of bootstrap.json is reachable.
 4. bootstrap.json syntax - IAs will bail out if your json syntax is bad. Check it with a linter such as https://jsonlint.com.
 
-If the package is being installed, the LaunchDaemon and Agent are loading, and bootstrap.json is accessible, move on to troubleshooting the instructions you are giving to IAs. You can do this most easily by looking at `/var/log/installapplications.log`, which should give you a pretty good idea of what is going wrong. You can also ask in #installapplications on the MacAdmins slack, and the community may be able to give you some pointers.
+If the package is being installed, the LaunchDaemon and Agent are loading, and bootstrap.json is accessible, move on to troubleshooting the instructions you are giving to IAs. 
+
+### My scripts aren't working / doing the right thing!###
+Make sure that you've properly defined root vs user script, as well as the proper stage (setupassistant vs userland) in your bootstrap.json file.
+
+
+### DEPNotify gets stuck ###
+This is almost always something to do with the item and not IAs itself. 
+* Do you have a background script (e.g. caffeinate) running that you forgot to set the "donotwait" value in your bootstrap.json? 
+* Is your script waiting for some sort of terminal input?
+* Check the logs at `/var/log/installapplications.log`. Have you spelled a path wrong in bootstrap.json, or have a bad hash value?
+
+
+### My question isn't answered here###
+Take a look at the logs, which are located at `/var/log/installapplications.log`. They're relatively verbose and should give you a pretty good idea of what is going wrong if the issue is with IAs itself. You can also ask in #installapplications on the MacAdmins slack, and the community may be able to give you some pointers.
