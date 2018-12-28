@@ -9,7 +9,7 @@ Check the following, starting from the top and working down.
 
 If the package is being installed, the LaunchDaemon and Agent are loading, and bootstrap.json is accessible, move on to troubleshooting the instructions you are giving to IAs. 
 
-### My scripts aren't working / doing the right thing!###
+### My scripts aren't working / doing the right thing! ###
 Make sure that you've properly defined root vs user script, as well as the proper stage (setupassistant vs userland) in your bootstrap.json file.
 
 
@@ -20,5 +20,5 @@ This is almost always something to do with the item and not IAs itself.
 * Check the logs at `/var/log/installapplications.log`. Have you spelled a path wrong in bootstrap.json, or have a bad hash value?
 
 
-### My question isn't answered here###
+### My question isn't answered here ###
 Take a look at the logs, which are located at `/var/log/installapplications.log`. They're relatively verbose and should give you a pretty good idea of what is going wrong if the issue is with IAs itself. You can also ask in #installapplications on the MacAdmins slack, and the community may be able to give you some pointers.
