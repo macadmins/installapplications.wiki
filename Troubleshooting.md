@@ -12,6 +12,9 @@ If the package is being installed, the LaunchDaemon and Agent are loading, and b
 ### My scripts aren't working / doing the right thing! ###
 Make sure that you've properly defined root vs user script, as well as the proper stage (setupassistant vs userland) in your bootstrap.json file.
 
+#### Curl crashes InstallApplications
+If you absolutely must use curl in your scripts, please pass the `-s` flag to curl to prevent InstallApplications from crashing.
+
 
 ### DEPNotify gets stuck ###
 This is almost always something to do with the item and not IAs itself. 
