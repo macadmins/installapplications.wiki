@@ -5,6 +5,7 @@ SimpleMDM does not install their own agent, so pushing out your InstallApplicati
 2. Navigate to SimpleMDM and click on the Apps link in the left sidebar
 3. Click the "Add App" button on the top right side of the Apps page and select "macOS Package"
 4. Upload your package and press Done.
+5. Ensure that you set your app to deploy to the device and not a user.
 
 
 ### Assigning your IAs Package for Deployment ###
