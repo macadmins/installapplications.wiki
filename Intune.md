@@ -1,6 +1,6 @@
 Microsoft Intune allows installing InstallApplications as a line of business application.
 
-** Adding your IAs Package as a Custom Line of Business App**
+## Adding your IAs Package as a Custom Line of Business App
 
 1. Build and sign InstallApplications.
 2. Following these [instructions](https://docs.microsoft.com/en-us/mem/intune/apps/lob-apps-macos), Use the Intune App Wrapping Tool for Mac to wrap the IA pkg.
