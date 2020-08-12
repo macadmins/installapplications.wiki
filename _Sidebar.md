@@ -9,6 +9,7 @@
 * [[Supported MDMs]]
   * [[Instructions for configuring FileWave]]
   * [[SimpleMDM]]
+  * [[Intune]]
 
 ### MDM Bugs
 * [[MDM Bugs]]
