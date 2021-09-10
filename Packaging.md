@@ -45,3 +45,11 @@ Fortunately, this process is fairly simple.
 
 
 More information on building distribution packages from multiple pkgs can be found [here](https://scriptingosx.com/2017/09/on-distribution-packages/).
+
+## Strip quarantine flags
+
+MacOS Monterey (as of Beta 6) will not launch the provided Python.framework if it still has the quarantine bit set.  This can happen if you download release files from GitHub onto a build machine and do not strip the quarantine bit before packaging for your MDM.  To strip these run
+
+`sudo xattr -r -d com.apple.quarantine /path/to/installapplications-x.y.z`
+
+before packaging.
