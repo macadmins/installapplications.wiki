@@ -1,4 +1,4 @@
-FileWave has a [knowledgebase article](https://kb.filewave.com/pages/viewpage.action?pageId=3508742) describing how to use InstallApplications and DEPNotify to take the place of their own FileWave client package.
+FileWave has a [knowledgebase article](https://kb.filewave.com/books/apple-school-business-manager/page/dep-notify-how-to-provide-progress-visibility-during-dep-activation-macos) describing how to use InstallApplications and DEPNotify to take the place of their own FileWave client package.
 
 The article does make certain assumptions; namely:
 1. You'll be using DEPNotify along with InstallApplications
